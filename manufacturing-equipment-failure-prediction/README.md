@@ -1,83 +1,220 @@
-Project 1 — Manufacturing Equipment Failure Prediction
-Project Overview
-An intelligent predictive maintenance system developed using KNIME, combining machine learning and Generative AI to identify manufacturing equipment failure risks and generate maintenance alerts.
+# Manufacturing Equipment Failure Prediction
 
-Business Objective
-Identify equipment at risk of failure.
-Support preventive maintenance decisions.
-Reduce the risk of unplanned production downtime.
-Compare machine learning models based on operational priorities.
-Translate model predictions into actionable maintenance alerts.
-Technologies Used
-KNIME Analytics Platform
-Decision Tree
-Random Forest
-OpenAI / GPT
-Data preprocessing and normalization
-Classification and performance evaluation
-Dataset
-The project analyzed 10,000 manufacturing records, including:
+### Predictive Maintenance | Machine Learning | Generative AI
 
-Air temperature
-Process temperature
-Rotational speed
-Torque
-Tool wear
-Machine quality type
-The dataset contained 339 failure cases, representing a failure rate of 3.39%.
+![KNIME](https://img.shields.io/badge/KNIME-Analytics-FFD800)
+![OpenAI](https://img.shields.io/badge/OpenAI-Generative_AI-412991)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Classification-2563EB)
+![Predictive Maintenance](https://img.shields.io/badge/Industry-Predictive_Maintenance-008080)
+![Status](https://img.shields.io/badge/Status-Proof_of_Concept-success)
 
-Workflow Architecture
-Complete KNIME Workflow
+---
 
-Stage 1 — Data Preprocessing
-Data ingestion, feature selection, categorical encoding, exploratory data analysis, normalization and training/test partitioning.
+## Executive Summary
 
-Data Preprocessing
+An intelligent predictive maintenance system combining machine learning and Generative AI to identify manufacturing equipment failure risks and generate actionable maintenance alerts.
 
-Stage 2 — Machine Learning and Generative AI
-Training and evaluation of Decision Tree and Random Forest classifiers, combined with an OpenAI-powered maintenance alert generation layer.
+Developed using KNIME Analytics Platform, the project compares Decision Tree and Random Forest classifiers to determine which model is better suited to the operational requirements of predictive maintenance.
 
-Machine Learning and GenAI
+## Project at a Glance
 
-Stage 3 — Performance Visualization
-Aggregation, transformation and visualization of model evaluation metrics to support comparative analysis.
+| Indicator | Result |
+|---|---:|
+| Manufacturing records analyzed | 10,000 |
+| Equipment failure cases | 339 |
+| Dataset failure rate | 3.39% |
+| Machine learning models | 2 |
+| Best classification accuracy | 98.27% |
+| AI-generated maintenance alerts | 25 |
 
-Performance Visualization
+[View Full Project Presentation (PDF)](manufacturing-failure-portfolio.pdf)
 
-Model Performance
-Evaluation Metric	Decision Tree	Random Forest
-Accuracy	98.27%	97.37%
-Recall	63.7%	23.5%
-Precision	81.2%	96.0%
-F1-Score	71.4%	37.8%
-ROC-AUC	0.883	0.960
-Failures Detected	65	24
-Missed Failures	37	78
-Key Findings
-Although the Random Forest achieved a higher ROC-AUC and precision, the Decision Tree demonstrated significantly better failure detection at the evaluated classification thresholds.
+---
 
-For predictive maintenance, recall is particularly important because missing an equipment failure can have greater operational consequences than conducting an unnecessary inspection.
+## Business Problem
 
-The Random Forest's stronger ranking performance suggests that classification threshold optimization could improve its practical usefulness.
+Unexpected equipment failures can lead to production interruptions, increased maintenance costs and operational inefficiencies.
 
-Generative AI Integration
-An OpenAI-powered LLM was integrated into the workflow to convert high-risk predictions and sensor readings into plain-language maintenance alerts.
+This project explores how machine learning and Generative AI can support proactive maintenance decisions by identifying equipment failure risks and translating predictions into understandable maintenance recommendations.
 
-The workflow generated 25 maintenance alerts from Random Forest predictions, demonstrating how traditional machine learning can be combined with Generative AI to support operational decision-making.
+### Business Objectives
 
-Future Improvements
-Optimize classification thresholds.
-Explore class imbalance mitigation techniques.
-Perform cross-validation and hyperparameter tuning.
-Validate preprocessing against potential data leakage.
-Improve the reliability of AI-generated maintenance recommendations.
-Evaluate the system using real-world operational data.
-Project Presentation
-View the complete project presentation (PDF)
+- Identify equipment at risk of failure.
+- Support preventive maintenance planning.
+- Compare predictive models based on operational priorities.
+- Minimize missed equipment failure predictions.
+- Generate actionable AI-powered maintenance alerts.
 
-Project Context
+---
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Manufacturing Sensor Data] --> B[Data Preprocessing]
+    B --> C[Exploratory Data Analysis]
+    B --> D[Training and Test Partition]
+    D --> E[Decision Tree]
+    D --> F[Random Forest]
+    E --> G[Model Evaluation]
+    F --> G
+    F --> H[High-Risk Predictions]
+    H --> I[OpenAI LLM]
+    I --> J[Maintenance Alerts]
+    G --> K[Performance Comparison]
+```
+
+### Complete KNIME Implementation
+
+![Complete KNIME Workflow](knime-workflow.png)
+
+---
+
+## Dataset and Feature Engineering
+
+The dataset contains 10,000 manufacturing observations with operational and environmental variables.
+
+| Feature | Description |
+|---|---|
+| Air Temperature | Environmental operating temperature |
+| Process Temperature | Equipment process temperature |
+| Rotational Speed | Machine rotational speed |
+| Torque | Mechanical rotational force |
+| Tool Wear | Accumulated tool usage |
+| Machine Type | Product quality category |
+
+The dataset presents a significant class imbalance, with equipment failures representing only 3.39% of observations.
+
+This makes recall and failure detection particularly important when evaluating model performance.
+
+---
+
+## Workflow Implementation
+
+### Stage 01 — Data Ingestion and Preprocessing
+
+![Data Preprocessing](01-data-preprocessing.png)
+
+- CSV data ingestion
+- Feature selection
+- Categorical encoding
+- Exploratory statistical analysis
+- Data normalization
+- Training and testing partitioning
+
+### Stage 02 — Machine Learning and Generative AI
+
+![Machine Learning and GenAI](02-machine-learning-genai.png)
+
+- Decision Tree model training
+- Random Forest model training
+- Classification and prediction
+- Confusion matrix evaluation
+- ROC curve analysis
+- OpenAI authentication and LLM integration
+- Automated maintenance alert generation
+
+### Stage 03 — Performance Visualization
+
+![Performance Visualization](03-performance-visualization.png)
+
+- Evaluation metric extraction
+- Data transformation
+- Results aggregation
+- Comparative performance visualization
+
+---
+
+## Model Performance Evaluation
+
+| Evaluation Metric | Decision Tree | Random Forest |
+|---|---:|---:|
+| Accuracy | **98.27%** | 97.37% |
+| Recall | **63.7%** | 23.5% |
+| Precision | 81.2% | **96.0%** |
+| F1-Score | **71.4%** | 37.8% |
+| ROC-AUC | 0.883 | **0.960** |
+| Failures Detected | **65** | 24 |
+| Missed Failures | **37** | 78 |
+
+### Model Selection
+
+**Decision Tree — Preferred model at the evaluated classification thresholds.**
+
+Although Random Forest achieved higher precision and ROC-AUC, the Decision Tree detected considerably more actual equipment failures.
+
+In predictive maintenance, failing to identify equipment at risk may have greater operational consequences than performing an unnecessary inspection.
+
+The Decision Tree therefore provided a more suitable balance between failure detection and overall classification performance under the tested conditions.
+
+The Random Forest's higher ROC-AUC suggests that threshold optimization could potentially improve its failure detection capabilities.
+
+---
+
+## Generative AI Integration
+
+The project extends traditional machine learning through an OpenAI-powered maintenance alert generation layer.
+
+```mermaid
+flowchart LR
+    A[Random Forest Predictions] --> B[Filter High-Risk Cases]
+    B --> C[Prepare Sensor Information]
+    C --> D[OpenAI LLM]
+    D --> E[Maintenance Alerts]
+```
+
+The workflow generated 25 maintenance alerts, demonstrating how predictive analytics can be combined with Generative AI to support operational decision-making.
+
+### Potential Business Value
+
+- More accessible interpretation of machine learning predictions
+- Automated generation of maintenance recommendations
+- Improved communication of equipment failure risks
+- Support for maintenance prioritization
+
+These benefits represent potential applications rather than measured production outcomes.
+
+---
+
+## Technical Skills Demonstrated
+
+| Category | Skills |
+|---|---|
+| Machine Learning | Decision Tree, Random Forest, classification |
+| Data Engineering | Data ingestion, transformation, normalization |
+| Data Analysis | Exploratory analysis, statistical evaluation |
+| Model Evaluation | Confusion matrices, ROC-AUC, precision, recall, F1-score |
+| Generative AI | OpenAI integration, prompt engineering |
+| Automation | KNIME workflow development and orchestration |
+| Business Analysis | Model selection and operational decision support |
+
+---
+
+## Limitations and Future Improvements
+
+- Optimize classification thresholds.
+- Investigate class imbalance mitigation techniques.
+- Perform cross-validation and hyperparameter tuning.
+- Validate preprocessing against potential data leakage.
+- Evaluate performance using real-world manufacturing data.
+- Introduce human validation of AI-generated maintenance alerts.
+- Develop automated monitoring and model retraining mechanisms.
+
+---
+
+## Project Documentation
+
+[View Complete Portfolio Presentation (PDF)](manufacturing-failure-portfolio.pdf)
+
+## Project Context
+
 Developed as an educational project during the MIT No-Code Agentic AI course.
 
-This project demonstrates an experimental predictive maintenance workflow and has not been deployed in a production manufacturing environment.
+This project demonstrates an experimental predictive maintenance workflow combining machine learning, data analytics and Generative AI. It has not been deployed in a production manufacturing environment.
 
+The architecture diagrams are simplified representations of the implemented KNIME workflow, and performance figures reflect the recorded project results.
+
+---
+
+[Return to Main AI & Automation Portfolio](../README.md)
 

@@ -166,3 +166,6 @@ This project represents an educational proof of concept demonstrating enterprise
 
 The original hosted n8n environment is no longer accessible. This repository documents the implemented architecture, methodology and recorded evaluation results rather than providing a currently executable application.
 
+---
+
+[Return to Main AI & Automation Portfolio](../README.md)

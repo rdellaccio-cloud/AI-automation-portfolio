@@ -123,6 +123,33 @@ This project demonstrates an experimental predictive maintenance workflow and ha
 
 ---
 
+---
+
+# Project 2 — MediSure Regulatory Intelligence
+
+An AI-powered regulatory research and compliance intelligence system combining Retrieval-Augmented Generation (RAG), vector databases, external web research and automated LLM evaluation.
+
+### Key Features
+
+- Regulatory document indexing and semantic retrieval
+- Pinecone vector database integration
+- OpenAI embeddings and LLM synthesis
+- DuckDuckGo web search integration
+- Dynamic tool calling
+- Automated LLM-as-a-Judge evaluation
+- Interconnected n8n workflows
+
+### Technologies
+
+n8n | OpenAI | Pinecone | RAG | DuckDuckGo | JavaScript | JSON
+
+### Project Documentation
+
+- [Explore the complete project](medisure-regulatory-intelligence/README.md)
+- [View the portfolio presentation (PDF)](medisure-regulatory-intelligence/medisure-portfolio.pdf)
+
+---
+
 # Project 3 — Multi-Agent Delivery Exception Resolution System
 
 **Flagship Agentic AI Project**
@@ -150,4 +177,3 @@ n8n | OpenAI | Agentic AI | RAG | JSON | Prompt Engineering | AI Guardrails | LL
 - [View the portfolio presentation (PDF)](multi-agent-delivery-exception-system/multi-agent-delivery-portfolio.pdf)
 
 ---
-

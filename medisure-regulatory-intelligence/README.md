@@ -108,3 +108,7 @@ Developed as part of the MIT No-Code Agentic AI course.
 This project is an educational proof of concept and is not intended to replace professional regulatory or compliance advice.
 
 The original hosted development environment is no longer accessible. This repository documents the implemented architecture, configurations and recorded results rather than providing a currently executable application.
+
+---
+
+[Return to Main AI & Automation Portfolio](../README.md)

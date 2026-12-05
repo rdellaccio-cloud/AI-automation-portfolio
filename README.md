@@ -121,6 +121,33 @@ This project demonstrates an experimental predictive maintenance workflow and ha
 
 ---
 
-## Additional Projects
+---
 
-More AI, machine learning and intelligent automation projects will be added as this portfolio develops.
+# Project 3 — Multi-Agent Delivery Exception Resolution System
+
+**Flagship Agentic AI Project**
+
+An intelligent multi-agent system designed to automate last-mile delivery exception management through policy-based reasoning, specialized AI agents, automated quality control and human escalation.
+
+### Key Features
+
+- Four specialized AI agents
+- Multi-agent workflow orchestration
+- Context-aware operational decision-making
+- Policy-based resolution recommendations
+- Automated customer communication
+- Input and output security guardrails
+- Human-in-the-loop escalation
+- Automated evaluation across 10 shipment scenarios
+
+### Technologies
+
+n8n | OpenAI | Agentic AI | RAG | JSON | Prompt Engineering | AI Guardrails | LLM Evaluation
+
+### Project Documentation
+
+- [Explore the complete project](multi-agent-delivery-exception-system/README.md)
+- [View the portfolio presentation (PDF)](multi-agent-delivery-exception-system/multi-agent-delivery-portfolio.pdf)
+
+---
+
